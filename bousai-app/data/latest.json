@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-11-29T06:17:10+09:00",
+ "generatedAt": "2026-11-29T11:36:01+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261129081449",
+   "time": "2026-11-29T08:14:00+09:00",
+   "place": "茨城県沖",
+   "magnitude": 3.4,
+   "maxIntensity": "1",
+   "depthKm": 50.0
+  },
+  {
+   "id": "20261129074647",
+   "time": "2026-11-29T07:46:00+09:00",
+   "place": "岩手県沖",
+   "magnitude": 3.9,
+   "maxIntensity": "2",
+   "depthKm": 40.0
+  },
   {
    "id": "20261128221813",
    "time": "2026-11-28T22:15:00+09:00",
@@ -105,22 +121,6 @@
    "magnitude": 3.8,
    "maxIntensity": "2",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261126213650",
-   "time": "2026-11-26T21:36:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "magnitude": 3.0,
-   "maxIntensity": "2",
-   "depthKm": 0.0
-  },
-  {
-   "id": "20261126194026",
-   "time": "2026-11-26T19:40:00+09:00",
-   "place": "陸奥湾",
-   "magnitude": 3.6,
-   "maxIntensity": "2",
-   "depthKm": 20.0
   }
  ],
  "tsunami": {
