@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-01T13:59:13+09:00",
+ "generatedAt": "2026-12-02T09:16:31+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261202030627",
+   "time": "2026-12-02T03:06:00+09:00",
+   "place": "青森県東方沖",
+   "magnitude": 3.5,
+   "maxIntensity": "1",
+   "depthKm": 50.0
+  },
+  {
+   "id": "20261201215303",
+   "time": "2026-12-01T21:53:00+09:00",
+   "place": "北海道東方沖",
+   "magnitude": 4.3,
+   "maxIntensity": "1",
+   "depthKm": 50.0
+  },
   {
    "id": "20261201085255",
    "time": "2026-12-01T08:52:00+09:00",
@@ -105,22 +121,6 @@
    "magnitude": 3.4,
    "maxIntensity": "1",
    "depthKm": 50.0
-  },
-  {
-   "id": "20261129074647",
-   "time": "2026-11-29T07:46:00+09:00",
-   "place": "岩手県沖",
-   "magnitude": 3.9,
-   "maxIntensity": "2",
-   "depthKm": 40.0
-  },
-  {
-   "id": "20261128221813",
-   "time": "2026-11-28T22:15:00+09:00",
-   "place": "カムチャツカ半島付近",
-   "magnitude": 6.8,
-   "maxIntensity": "1",
-   "depthKm": 180.0
   }
  ],
  "tsunami": {
