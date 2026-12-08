@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-08T12:45:30+09:00",
+ "generatedAt": "2026-12-09T00:52:24+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261208170103",
+   "time": "2026-12-08T17:01:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.5,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261208124408",
+   "time": "2026-12-08T12:44:00+09:00",
+   "place": "長野県北部",
+   "magnitude": 2.1,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
   {
    "id": "20261207230925",
    "time": "2026-12-07T23:09:00+09:00",
@@ -105,22 +121,6 @@
    "magnitude": 2.1,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261206080817",
-   "time": "2026-12-06T08:08:00+09:00",
-   "place": "熊本県熊本地方",
-   "magnitude": 3.4,
-   "maxIntensity": "2",
-   "depthKm": 0.0
-  },
-  {
-   "id": "20261206052849",
-   "time": "2026-12-06T05:28:00+09:00",
-   "place": "奄美大島北東沖",
-   "magnitude": 4.1,
-   "maxIntensity": "2",
-   "depthKm": 70.0
   }
  ],
  "tsunami": {
