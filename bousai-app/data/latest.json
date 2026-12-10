@@ -1,7 +1,15 @@
 {
- "generatedAt": "2026-12-10T00:25:51+09:00",
+ "generatedAt": "2026-12-10T14:55:35+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261210100022",
+   "time": "2026-12-10T10:00:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.8,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
   {
    "id": "20261210001256",
    "time": "2026-12-10T00:12:00+09:00",
@@ -112,14 +120,6 @@
    "place": "熊本県天草・芦北地方",
    "magnitude": 2.8,
    "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261207013752",
-   "time": "2026-12-07T01:37:00+09:00",
-   "place": "長野県南部",
-   "magnitude": 3.2,
-   "maxIntensity": "2",
    "depthKm": 10.0
   }
  ],
