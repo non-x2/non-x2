@@ -1,7 +1,47 @@
 {
- "generatedAt": "2026-12-11T08:27:59+09:00",
+ "generatedAt": "2026-12-11T21:17:24+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261211165216",
+   "time": "2026-12-11T16:52:00+09:00",
+   "place": "網走地方",
+   "magnitude": 2.7,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
+  {
+   "id": "20261211164029",
+   "time": "2026-12-11T16:40:00+09:00",
+   "place": "宮城県沖",
+   "magnitude": 4.3,
+   "maxIntensity": "2",
+   "depthKm": 40.0
+  },
+  {
+   "id": "20261211151403",
+   "time": "2026-12-11T15:14:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.4,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261211124106",
+   "time": "2026-12-11T12:41:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.3,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261211115428",
+   "time": "2026-12-11T11:54:00+09:00",
+   "place": "長野県北部",
+   "magnitude": 2.3,
+   "maxIntensity": "1",
+   "depthKm": 20.0
+  },
   {
    "id": "20261211023150",
    "time": "2026-12-11T02:31:00+09:00",
@@ -81,46 +121,6 @@
    "magnitude": 2.5,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261208124408",
-   "time": "2026-12-08T12:44:00+09:00",
-   "place": "長野県北部",
-   "magnitude": 2.1,
-   "maxIntensity": "1",
-   "depthKm": 0.0
-  },
-  {
-   "id": "20261207230925",
-   "time": "2026-12-07T23:09:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "magnitude": 3.5,
-   "maxIntensity": "2",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261207203611",
-   "time": "2026-12-07T20:36:00+09:00",
-   "place": "福島県沖",
-   "magnitude": 4.0,
-   "maxIntensity": "2",
-   "depthKm": 60.0
-  },
-  {
-   "id": "20261207170000",
-   "time": "2026-12-07T17:00:00+09:00",
-   "place": "",
-   "magnitude": null,
-   "maxIntensity": "",
-   "depthKm": null
-  },
-  {
-   "id": "20261207145721",
-   "time": "2026-12-07T14:57:00+09:00",
-   "place": "根室地方中部",
-   "magnitude": 4.1,
-   "maxIntensity": "2",
-   "depthKm": 90.0
   }
  ],
  "tsunami": {
