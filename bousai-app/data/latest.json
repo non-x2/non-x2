@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-12T15:05:55+09:00",
+ "generatedAt": "2026-12-13T07:40:58+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261213070943",
+   "time": "2026-12-13T07:09:00+09:00",
+   "place": "岩手県内陸北部",
+   "magnitude": 3.2,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261213015755",
+   "time": "2026-12-13T01:57:00+09:00",
+   "place": "北海道東方沖",
+   "magnitude": 4.2,
+   "maxIntensity": "1",
+   "depthKm": 40.0
+  },
+  {
+   "id": "20261213012900",
+   "time": "2026-12-13T01:29:00+09:00",
+   "place": "茨城県沖",
+   "magnitude": 3.3,
+   "maxIntensity": "1",
+   "depthKm": 50.0
+  },
+  {
+   "id": "20261213001351",
+   "time": "2026-12-13T00:13:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 1.7,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
   {
    "id": "20261212122201",
    "time": "2026-12-12T12:22:00+09:00",
@@ -89,38 +121,6 @@
    "magnitude": 2.2,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261210171738",
-   "time": "2026-12-10T17:17:00+09:00",
-   "place": "種子島近海",
-   "magnitude": 3.1,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261210100022",
-   "time": "2026-12-10T10:00:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "magnitude": 2.8,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261210001256",
-   "time": "2026-12-10T00:12:00+09:00",
-   "place": "石川県能登地方",
-   "magnitude": 2.6,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261209231241",
-   "time": "2026-12-09T23:12:00+09:00",
-   "place": "宮古島近海",
-   "magnitude": 3.4,
-   "maxIntensity": "1",
-   "depthKm": 40.0
   }
  ],
  "tsunami": {
