@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:59:03+09:00",
+ "generatedAt": "2026-12-16T18:55:19+09:00",
  "source": "米国ハリケーンセンター（NHC/CPHC、https://www.nhc.noaa.gov/）＋米軍合同台風警報センター（JTWC、https://www.metoc.navy.mil/jtwc/）",
  "note": "日本周辺（北西太平洋）は気象庁が担当（latest.json）。このファイルは含みません。",
  "count": 2,
@@ -9,52 +9,41 @@
    "bin": "05S",
    "name": "Bertrand",
    "basin": "南半球",
-   "category": "サイクロン",
-   "issue": "2026-12-15T12:00:00+00:00",
+   "category": "熱帯暴風",
+   "issue": "2026-12-16T00:00:00+00:00",
    "analysis": {
     "hours": 0,
-    "validTime": "2026-12-15T12:00:00+00:00",
-    "category": "サイクロン",
-    "lat": -20.4,
-    "lon": 67.7,
-    "windMs": 33,
+    "validTime": "2026-12-16T00:00:00+00:00",
+    "category": "熱帯暴風",
+    "lat": -21.2,
+    "lon": 67.9,
+    "windMs": 31,
     "gustMs": null,
     "pressure": null,
-    "galeRadiusKm": 250
+    "galeRadiusKm": 259
    },
    "forecast": [
     {
      "hours": 12,
-     "validTime": "2026-12-16T00:00:00+00:00",
+     "validTime": "2026-12-16T12:00:00+00:00",
      "category": "熱帯暴風",
-     "lat": -21.1,
-     "lon": 67.9,
+     "lat": -21.5,
+     "lon": 68.2,
      "windMs": 23,
      "gustMs": null,
      "pressure": null,
-     "galeRadiusKm": 204
+     "galeRadiusKm": 185
     },
     {
      "hours": 24,
-     "validTime": "2026-12-16T12:00:00+00:00",
+     "validTime": "2026-12-17T00:00:00+00:00",
      "category": "熱帯暴風",
-     "lat": -21.6,
-     "lon": 68.5,
+     "lat": -21.4,
+     "lon": 68.7,
      "windMs": 18,
      "gustMs": null,
      "pressure": null,
-     "galeRadiusKm": 148
-    },
-    {
-     "hours": 36,
-     "validTime": "2026-12-17T00:00:00+00:00",
-     "category": "熱帯低気圧",
-     "lat": -21.6,
-     "lon": 69.4,
-     "windMs": 15,
-     "gustMs": null,
-     "pressure": null,
-     "galeRadiusKm": null
+     "galeRadiusKm": 130
     }
    ],
    "track": []
@@ -64,15 +53,15 @@
    "bin": "07P",
    "name": "Yani",
    "basin": "南半球",
-   "category": "サイクロン",
-   "issue": "2026-12-15T18:00:00+00:00",
+   "category": "熱帯暴風",
+   "issue": "2026-12-16T06:00:00+00:00",
    "analysis": {
     "hours": 0,
-    "validTime": "2026-12-15T18:00:00+00:00",
-    "category": "サイクロン",
-    "lat": -11.8,
-    "lon": -165.5,
-    "windMs": 33,
+    "validTime": "2026-12-16T06:00:00+00:00",
+    "category": "熱帯暴風",
+    "lat": -11.4,
+    "lon": -165.2,
+    "windMs": 28,
     "gustMs": null,
     "pressure": null,
     "galeRadiusKm": 93
@@ -80,44 +69,33 @@
    "forecast": [
     {
      "hours": 12,
-     "validTime": "2026-12-16T06:00:00+00:00",
-     "category": "熱帯暴風",
-     "lat": -11.7,
-     "lon": -165.1,
-     "windMs": 31,
-     "gustMs": null,
-     "pressure": null,
-     "galeRadiusKm": 93
-    },
-    {
-     "hours": 24,
      "validTime": "2026-12-16T18:00:00+00:00",
-     "category": "熱帯暴風",
-     "lat": -11.3,
-     "lon": -165.0,
-     "windMs": 26,
-     "gustMs": null,
-     "pressure": null,
-     "galeRadiusKm": 93
-    },
-    {
-     "hours": 36,
-     "validTime": "2026-12-17T06:00:00+00:00",
      "category": "熱帯暴風",
      "lat": -10.9,
      "lon": -165.0,
-     "windMs": 18,
+     "windMs": 23,
      "gustMs": null,
      "pressure": null,
      "galeRadiusKm": 74
     },
     {
-     "hours": 48,
+     "hours": 24,
+     "validTime": "2026-12-17T06:00:00+00:00",
+     "category": "熱帯暴風",
+     "lat": -10.6,
+     "lon": -164.9,
+     "windMs": 18,
+     "gustMs": null,
+     "pressure": null,
+     "galeRadiusKm": 56
+    },
+    {
+     "hours": 36,
      "validTime": "2026-12-17T18:00:00+00:00",
      "category": "熱帯低気圧",
-     "lat": -10.6,
-     "lon": -165.0,
-     "windMs": 13,
+     "lat": -10.3,
+     "lon": -164.9,
+     "windMs": 15,
      "gustMs": null,
      "pressure": null,
      "galeRadiusKm": null
