@@ -64,7 +64,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: リポジトリを取得
         uses: actions/checkout@v4
@@ -91,4 +91,14 @@ jobs:
 
       - name: 公開する
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: 失敗したら30秒待つ
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: もう1回だけ公開する
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
