@@ -1,7 +1,31 @@
 {
- "generatedAt": "2026-12-19T15:54:23+09:00",
+ "generatedAt": "2026-12-20T02:52:24+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261220015054",
+   "time": "2026-12-20T01:50:00+09:00",
+   "place": "群馬県北部",
+   "magnitude": 3.1,
+   "maxIntensity": "2",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261220014828",
+   "time": "2026-12-20T01:48:00+09:00",
+   "place": "岩手県沖",
+   "magnitude": 3.2,
+   "maxIntensity": "1",
+   "depthKm": 50.0
+  },
+  {
+   "id": "20261219231317",
+   "time": "2026-12-19T23:13:00+09:00",
+   "place": "沖縄本島近海",
+   "magnitude": 3.3,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
   {
    "id": "20261219124355",
    "time": "2026-12-19T12:43:00+09:00",
@@ -96,30 +120,6 @@
    "place": "熊本県天草・芦北地方",
    "magnitude": 2.8,
    "maxIntensity": "2",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261218214215",
-   "time": "2026-12-18T21:42:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "magnitude": 2.3,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261218201435",
-   "time": "2026-12-18T20:14:00+09:00",
-   "place": "根室半島南東沖",
-   "magnitude": 4.1,
-   "maxIntensity": "2",
-   "depthKm": 50.0
-  },
-  {
-   "id": "20261218131031",
-   "time": "2026-12-18T13:10:00+09:00",
-   "place": "島根県東部",
-   "magnitude": 3.0,
-   "maxIntensity": "1",
    "depthKm": 10.0
   }
  ],
