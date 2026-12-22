@@ -1,7 +1,15 @@
 {
- "generatedAt": "2026-12-22T05:24:54+09:00",
+ "generatedAt": "2026-12-22T18:29:55+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261222181109",
+   "time": "2026-12-22T18:11:00+09:00",
+   "place": "熊本県熊本地方",
+   "magnitude": 3.2,
+   "maxIntensity": "2",
+   "depthKm": 10.0
+  },
   {
    "id": "20261222035607",
    "time": "2026-12-22T03:56:00+09:00",
@@ -113,14 +121,6 @@
    "magnitude": 2.7,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261219121242",
-   "time": "2026-12-19T12:12:00+09:00",
-   "place": "駿河湾",
-   "magnitude": 3.7,
-   "maxIntensity": "2",
-   "depthKm": 30.0
   }
  ],
  "tsunami": {
