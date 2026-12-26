@@ -1,7 +1,31 @@
 {
- "generatedAt": "2026-12-26T10:42:02+09:00",
+ "generatedAt": "2026-12-26T17:59:38+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261226164428",
+   "time": "2026-12-26T16:44:00+09:00",
+   "place": "新潟県下越地方",
+   "magnitude": 2.3,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20261226123026",
+   "time": "2026-12-26T12:30:00+09:00",
+   "place": "千葉県北東部",
+   "magnitude": 3.4,
+   "maxIntensity": "2",
+   "depthKm": 40.0
+  },
+  {
+   "id": "20261226105400",
+   "time": "2026-12-26T10:54:00+09:00",
+   "place": "大隅半島東方沖",
+   "magnitude": 4.2,
+   "maxIntensity": "2",
+   "depthKm": 20.0
+  },
   {
    "id": "20261226093214",
    "time": "2026-12-26T09:32:00+09:00",
@@ -97,30 +121,6 @@
    "magnitude": 2.8,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261224001104",
-   "time": "2026-12-24T00:11:00+09:00",
-   "place": "茨城県沖",
-   "magnitude": 3.0,
-   "maxIntensity": "1",
-   "depthKm": 50.0
-  },
-  {
-   "id": "20261223220239",
-   "time": "2026-12-23T22:03:00+09:00",
-   "place": "トカラ列島近海",
-   "magnitude": 2.0,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261223220108",
-   "time": "2026-12-23T22:01:00+09:00",
-   "place": "トカラ列島近海",
-   "magnitude": 2.2,
-   "maxIntensity": "1",
-   "depthKm": 20.0
   }
  ],
  "tsunami": {
