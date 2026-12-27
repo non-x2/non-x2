@@ -1,7 +1,39 @@
 {
- "generatedAt": "2026-12-27T15:27:26+09:00",
+ "generatedAt": "2026-12-27T22:54:56+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261227221501",
+   "time": "2026-12-27T22:15:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.8,
+   "maxIntensity": "3",
+   "depthKm": 0.0
+  },
+  {
+   "id": "20261227221335",
+   "time": "2026-12-27T22:13:00+09:00",
+   "place": "熊本県熊本地方",
+   "magnitude": 1.9,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
+  {
+   "id": "20261227193403",
+   "time": "2026-12-27T19:34:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.7,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
+  {
+   "id": "20261227154803",
+   "time": "2026-12-27T15:48:00+09:00",
+   "place": "岩手県内陸南部",
+   "magnitude": 3.0,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
   {
    "id": "20261227132355",
    "time": "2026-12-27T13:23:00+09:00",
@@ -88,38 +120,6 @@
    "place": "茨城県南部",
    "magnitude": 3.5,
    "maxIntensity": "2",
-   "depthKm": 50.0
-  },
-  {
-   "id": "20261224194533",
-   "time": "2026-12-24T19:45:00+09:00",
-   "place": "宮城県沖",
-   "magnitude": 3.5,
-   "maxIntensity": "1",
-   "depthKm": 60.0
-  },
-  {
-   "id": "20261224130636",
-   "time": "2026-12-24T13:06:00+09:00",
-   "place": "千葉県南東沖",
-   "magnitude": 4.9,
-   "maxIntensity": "2",
-   "depthKm": 40.0
-  },
-  {
-   "id": "20261224105551",
-   "time": "2026-12-24T10:55:00+09:00",
-   "place": "愛媛県南予",
-   "magnitude": 4.0,
-   "maxIntensity": "2",
-   "depthKm": 40.0
-  },
-  {
-   "id": "20261224104504",
-   "time": "2026-12-24T10:45:00+09:00",
-   "place": "宮城県沖",
-   "magnitude": 3.8,
-   "maxIntensity": "1",
    "depthKm": 50.0
   }
  ],
