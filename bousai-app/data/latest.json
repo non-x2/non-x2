@@ -1,7 +1,15 @@
 {
- "generatedAt": "2026-12-28T21:21:29+09:00",
+ "generatedAt": "2026-12-29T07:56:13+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20261229060325",
+   "time": "2026-12-29T06:03:00+09:00",
+   "place": "長野県南部",
+   "magnitude": 2.9,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
   {
    "id": "20261228173635",
    "time": "2026-12-28T17:36:00+09:00",
@@ -113,14 +121,6 @@
    "magnitude": 2.3,
    "maxIntensity": "1",
    "depthKm": 10.0
-  },
-  {
-   "id": "20261226123026",
-   "time": "2026-12-26T12:30:00+09:00",
-   "place": "千葉県北東部",
-   "magnitude": 3.4,
-   "maxIntensity": "2",
-   "depthKm": 40.0
   }
  ],
  "tsunami": {
