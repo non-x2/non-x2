@@ -1,7 +1,23 @@
 {
- "generatedAt": "2027-01-01T20:46:49+09:00",
+ "generatedAt": "2027-01-02T05:25:47+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20270102033036",
+   "time": "2027-01-02T03:30:00+09:00",
+   "place": "釧路沖",
+   "magnitude": 3.4,
+   "maxIntensity": "1",
+   "depthKm": 40.0
+  },
+  {
+   "id": "20270102023625",
+   "time": "2027-01-02T02:36:00+09:00",
+   "place": "熊本県熊本地方",
+   "magnitude": 3.3,
+   "maxIntensity": "2",
+   "depthKm": 10.0
+  },
   {
    "id": "20270101152039",
    "time": "2027-01-01T15:13:00+09:00",
@@ -105,22 +121,6 @@
    "magnitude": 4.1,
    "maxIntensity": "3",
    "depthKm": 50.0
-  },
-  {
-   "id": "20261230152155",
-   "time": "2026-12-30T15:21:00+09:00",
-   "place": "静岡県西部",
-   "magnitude": 2.4,
-   "maxIntensity": "1",
-   "depthKm": 20.0
-  },
-  {
-   "id": "20261230144402",
-   "time": "2026-12-30T14:44:00+09:00",
-   "place": "茨城県北部",
-   "magnitude": 3.4,
-   "maxIntensity": "1",
-   "depthKm": 90.0
   }
  ],
  "tsunami": {
