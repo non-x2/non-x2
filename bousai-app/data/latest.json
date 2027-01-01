@@ -1,7 +1,47 @@
 {
- "generatedAt": "2027-01-01T12:10:24+09:00",
+ "generatedAt": "2027-01-01T20:46:49+09:00",
  "source": "気象庁（https://www.jma.go.jp/）",
  "quakes": [
+  {
+   "id": "20270101152039",
+   "time": "2027-01-01T15:13:00+09:00",
+   "place": "茨城県北部",
+   "magnitude": 2.2,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20270101140354",
+   "time": "2027-01-01T14:03:00+09:00",
+   "place": "橘湾",
+   "magnitude": 2.4,
+   "maxIntensity": "1",
+   "depthKm": 10.0
+  },
+  {
+   "id": "20270101140013",
+   "time": "2027-01-01T14:00:00+09:00",
+   "place": "宮城県沖",
+   "magnitude": 3.7,
+   "maxIntensity": "2",
+   "depthKm": 70.0
+  },
+  {
+   "id": "20270101131547",
+   "time": "2027-01-01T13:15:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.4,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
+  {
+   "id": "20270101120654",
+   "time": "2027-01-01T12:06:00+09:00",
+   "place": "熊本県天草・芦北地方",
+   "magnitude": 2.2,
+   "maxIntensity": "1",
+   "depthKm": 0.0
+  },
   {
    "id": "20270101075224",
    "time": "2027-01-01T07:52:00+09:00",
@@ -81,46 +121,6 @@
    "magnitude": 3.4,
    "maxIntensity": "1",
    "depthKm": 90.0
-  },
-  {
-   "id": "20261230125502",
-   "time": "2026-12-30T12:55:00+09:00",
-   "place": "青森県津軽南部",
-   "magnitude": 2.9,
-   "maxIntensity": "1",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261230111411",
-   "time": "2026-12-30T11:14:00+09:00",
-   "place": "青森県津軽北部",
-   "magnitude": 4.9,
-   "maxIntensity": "4",
-   "depthKm": 10.0
-  },
-  {
-   "id": "20261230005225",
-   "time": "2026-12-30T00:52:00+09:00",
-   "place": "熊本県天草・芦北地方",
-   "magnitude": 2.5,
-   "maxIntensity": "2",
-   "depthKm": 0.0
-  },
-  {
-   "id": "20261230000018",
-   "time": "2026-12-30T00:00:00+09:00",
-   "place": "北海道東方沖",
-   "magnitude": 4.1,
-   "maxIntensity": "1",
-   "depthKm": 60.0
-  },
-  {
-   "id": "20261229174338",
-   "time": "2026-12-29T17:43:00+09:00",
-   "place": "静岡県中部",
-   "magnitude": 3.2,
-   "maxIntensity": "1",
-   "depthKm": 30.0
   }
  ],
  "tsunami": {
